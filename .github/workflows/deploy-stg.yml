@@ -1,0 +1,54 @@
+name: Build and Deploy to FTP staging website
+
+on:
+  push:
+    branches: [develop]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Cache Yarn dependencies
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/yarn
+          key: ${{ runner.os }}-yarn-${{ hashFiles('**/yarn.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-yarn-
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "yarn"
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+
+      - name: Build project
+        run: yarn build
+
+      - name: Deploy to FTP server
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ftp.arcon.a2hosted.com
+          port: 21
+          username: ${{ secrets.A2HOSTING_STAGING_FTP_USERNAME }}
+          password: ${{ secrets.A2HOSTING_STAGING_FTP_PASSWORD }}
+          local-dir: "./out/"
+          server-dir: "/"
+          exclude: |
+            .git
+            .git/
+            .git/**
+            **/.git
+            **/.git/**
+            .Ds_Store
+            **/node_modules/**
+            **/.github/**
+            **/README.md

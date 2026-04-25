@@ -1,0 +1,32 @@
+// src/app/robots.ts
+export const dynamic = "force-static";
+export const revalidate = false;
+
+import type { MetadataRoute } from "next";
+import { SITE_CONFIG } from "../lib/seo";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/admin/", "/api/", "/_next/", "/out/"],
+      },
+      {
+        userAgent: "GPTBot",
+        disallow: "/",
+      },
+      {
+        userAgent: "ChatGPT-User",
+        disallow: "/",
+      },
+      {
+        userAgent: "CCBot",
+        disallow: "/",
+      },
+    ],
+    sitemap: `${SITE_CONFIG.url}/sitemap.xml`,
+    host: SITE_CONFIG.url,
+  };
+}

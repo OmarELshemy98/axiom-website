@@ -1,0 +1,336 @@
+body {
+  color: rgba(21, 75, 98, 0.98);
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+}
+
+a {
+  text-decoration: none;
+}
+
+.sectors-header {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.2rem;
+}
+
+.containted a {
+  color: #154b62;
+  text-decoration: none;
+}
+
+/* New, reusable class for the main sector banner */
+.sector-hero-banner {
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 500px;
+  width: 100%;
+}
+
+.firstPart {
+  color: rgba(21, 75, 98, 0.98);
+  font-size: 1.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2.3125rem; /* 123.333% */
+}
+.number {
+  color: #000;
+  text-align: center;
+  font-size: 1.6875rem;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 2.5rem; /* 148.148% */
+}
+.Space {
+  margin-bottom: 5%;
+}
+.secondPart {
+  font-size: 1.875rem;
+  line-height: 2.43rem;
+  font-weight: 300;
+  margin-top: 1%;
+  position: relative;
+}
+
+.photoPart {
+  position: absolute;
+  z-index: -3;
+  width: 30%;
+  right: 0;
+}
+
+.FirstParagh {
+  color: rgba(21, 75, 98, 0.98);
+  font-size: 1.875rem;
+  font-style: normal;
+  text-align: center;
+  font-weight: 300;
+  line-height: 2rem; /* 106.667% */
+}
+
+.SecondParagh {
+  color: rgba(21, 75, 98, 0.98);
+  font-size: 1.125rem;
+  font-style: normal;
+  text-align: center;
+  font-weight: 300;
+  line-height: 1.75rem; /* 155.556% */
+}
+
+.ellipseRobots {
+  width: 22rem;
+  height: 56rem;
+  border-radius: 50%;
+  position: absolute;
+  z-index: -999;
+  bottom: 10rem;
+  right: 20rem;
+  rotate: 140deg;
+  opacity: 0.4;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(89, 255, 189, 0.58),
+    transparent
+  );
+}
+
+.ellipseRobot {
+  width: 34%;
+  height: 56rem;
+  border-radius: 50%;
+  position: absolute;
+  z-index: -999;
+  bottom: 5rem;
+  right: 45rem;
+  rotate: 110deg;
+  opacity: 0.4;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(89, 255, 189, 0.58),
+    transparent
+  );
+}
+
+.ellipseEng {
+  width: 40%;
+  height: 100%;
+  clip-path: ellipse(26% 53% at 46% 53%);
+  position: absolute;
+  z-index: -999;
+  bottom: 10rem;
+  left: 10rem;
+  rotate: 115deg;
+  opacity: 0.4;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(89, 255, 189, 0.58),
+    transparent
+  );
+}
+
+.ellipse {
+  width: 22rem;
+  height: 56rem;
+  border-radius: 50%;
+  position: absolute;
+  z-index: -999;
+  bottom: 5rem;
+  left: 35rem;
+  rotate: 110deg;
+  opacity: 0.5;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(89, 255, 189, 0.58),
+    transparent
+  );
+}
+
+.brief {
+  color: #000;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 3.5rem;
+}
+
+.brief-child {
+  font-size: 1.5rem;
+  color: rgba(21, 75, 98, 0.98);
+  font-weight: 300;
+  line-height: 2.4rem;
+}
+
+.MISSION p,
+.VISION p {
+  color: #105478;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 2.4rem;
+  padding-top: 3%;
+}
+
+.mission-vision {
+  background: radial-gradient(ellipse, rgba(0, 204, 255, 0.21), transparent);
+}
+
+.EngFirstParagh {
+  color: #000;
+  font-size: 2.7rem;
+  font-weight: 400;
+  line-height: 2.7rem;
+  padding-top: 3%;
+}
+
+.EngSecondParagh {
+  font-size: 1.3rem;
+  font-weight: 300;
+  line-height: 2rem;
+  padding-top: 3%;
+  padding-bottom: 4%;
+  margin: 0;
+}
+
+.LogParagh {
+  font-size: 1.4rem;
+  font-weight: 300;
+  line-height: 2rem;
+  padding-bottom: 4%;
+  padding-top: 0;
+}
+
+.Heade {
+  color: #000;
+  text-align: center;
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 4rem; /* 160% */
+}
+
+.line-with-symbol {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #000;
+  width: 70%;
+  margin: auto;
+}
+
+.line-with-symbol::before,
+.line-with-symbol::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #000;
+}
+
+.portSecondParagh {
+  padding: 0;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 300;
+  line-height: 1.2rem;
+}
+
+.TurnkeyProjects {
+  background: radial-gradient(ellipse at center, #d7ffed, white, transparent);
+}
+
+/* Redundant classes removed, use .sector-hero-banner instead */
+/*
+.EngHeader, .Logisticheader, .manheader, .transheader, .infoheader {
+    ...
+}
+*/
+
+@media (max-width: 1286px) {
+  .EngFirstParagh {
+    font-size: 2rem;
+    line-height: 2rem;
+  }
+  .EngSecondParagh {
+    line-height: 1.8rem;
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 990px) {
+  .EngFirstParagh {
+    font-size: 3.5rem;
+    line-height: 3.5rem;
+  }
+  .EngSecondParagh {
+    line-height: 3rem;
+    font-size: 3rem;
+  }
+
+  /* Adjust hero banner height for mobile if needed */
+  .sector-hero-banner {
+    height: 300px;
+    background-size: cover;
+  }
+
+  .firstPart,
+  .secondPart {
+    width: 100%;
+    text-align: center;
+  }
+
+  .photoPart {
+    display: none;
+  }
+
+  .photoPartmob {
+    z-index: -3;
+    justify-content: flex-end;
+    align-self: flex-end;
+    padding: 0;
+    height: 200px;
+  }
+
+  .photoPartmob div {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .FirstParagh,
+  .SecondParagh {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .Heade {
+    font-weight: bold;
+    line-height: 44px;
+    margin-top: 4%;
+  }
+  .FirstParagh {
+    font-weight: 300;
+    padding-top: 4%;
+    padding-bottom: 4%;
+  }
+}
+@media (max-width: 768px) {
+  .first-section {
+    max-width: 90%;
+    margin: auto;
+  }
+  .Robotics {
+    max-width: 90%;
+    margin: auto;
+  }
+  .EngineeringLearningSystems {
+    max-width: 90%;
+    margin: auto;
+  }
+  .VocationalTrainingSystems {
+    max-width: 90%;
+    margin: auto;
+  }
+  .DigitalLearningSolutions {
+    max-width: 90%;
+    margin: auto;
+  }
+}

@@ -1,0 +1,228 @@
+/* Core Footer Layout */
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.footer-black {
+  background-color: #1e1e1e;
+}
+
+.main-footer-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 2rem 2rem;
+}
+
+/* Top section with logo and social icons */
+.footer-header-section {
+  display: flex;
+  justify-content: space-between;
+
+  align-items: center; /* This centers the logo and "Follow Us" vertically */
+  /* width: 100%; */
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.follow-us-container {
+  display: flex;
+  /* margin-left: 400px; */
+  flex-direction: column;
+  text-align: left; /* Align text to the right within its container */
+}
+
+.follow-us-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.social-icons-container {
+  display: flex;
+  justify-content: flex-end; /* Align icons to the right */
+  gap: 0.5rem;
+}
+
+.social-icon {
+  width: 2.8rem;
+  height: 2.8rem;
+}
+
+.social-icon:hover {
+  fill: #ade5ff;
+}
+
+/* Main links container */
+.footer-content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 2rem;
+  overflow-x: hidden;
+  /* flex-wrap: wrap; */
+  /* gap: 8rem; */
+}
+
+/* Columns */
+.footer-column,
+.footer-column-with-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Corrected alignment */
+  /* margin-top: 25px; */
+}
+
+.footer-column-with-divider {
+  border-right: 1px solid #333;
+  /* padding-right: 4rem; */
+}
+
+.footer-column-without-title {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sectors-columns-wrapper {
+  display: flex;
+  gap: 2.5rem;
+  /* padding-right: 4rem; */
+  /* border-right: 1px solid #333; */
+}
+
+/* Individual link sections */
+.footer-links-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Corrected alignment */
+  gap: 8rem;
+}
+
+/* Updated font styles and alignment for headers */
+.footer-column-header {
+  color: #fff;
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.5rem;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+/* Updated font styles and alignment for links */
+.footer-link {
+  color: #fff;
+  text-align: left;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5rem;
+  white-space: nowrap;
+  text-decoration: none;
+  margin-bottom: 0.25rem;
+  transition: color 0.3s;
+}
+
+.footer-link:hover {
+  color: #ccc;
+}
+
+/* Copyright text at the bottom */
+.copyright-text {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #aaa;
+  line-height: 2.875rem;
+  margin-top: 2rem;
+}
+
+/* Tablet Breakpoint */
+@media (max-width: 1024px) {
+  /* .footer-column-with-divider,
+  .sectors-columns-wrapper {
+    padding-right: 2rem;
+  } */
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 988px) {
+  .main-footer-container {
+    padding: 2rem 1rem;
+  }
+
+  .footer-header-section {
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+    text-align: center;
+  }
+
+  .follow-us-container {
+    margin-top: 1.5rem;
+    align-items: flex-start;
+    align-items: center;
+    text-align: center;
+  }
+
+  .social-icons-container {
+    justify-content: flex-start;
+  }
+
+  .footer-content-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .footer-column-with-divider,
+  .sectors-columns-wrapper,
+  .footer-links-wrapper {
+    border-right: none;
+    padding-right: 0;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .sectors-columns-wrapper {
+    flex-direction: column;
+    gap: 0rem;
+    align-items: flex-start;
+  }
+
+  .footer-column,
+  .footer-column-with-header,
+  .footer-column-without-title {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .footer-content-wrapper > * {
+    border-bottom: 1px solid #333;
+    padding-bottom: 1.5rem;
+  }
+
+  .footer-content-wrapper > *:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .footer-link {
+    font-size: 1.1rem;
+    padding: 0.5rem 0;
+    margin-bottom: 0.5rem;
+  }
+
+  .copyright-text {
+    justify-content: center;
+    margin-top: 1.5rem;
+    white-space: nowrap;
+  }
+}

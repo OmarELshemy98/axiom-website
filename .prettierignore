@@ -1,0 +1,23 @@
+# Ignore build outputs
+.next/
+out/
+dist/
+build/
+
+# Ignore node_modules
+node_modules/
+
+# Ignore package files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore generated files
+*.d.ts
+*.min.js
+*.min.css
+
+# Ignore config files
+.git/
+.github/
+.vscode/

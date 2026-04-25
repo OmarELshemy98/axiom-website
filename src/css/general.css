@@ -1,0 +1,41 @@
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+.head-contains a {
+  color: #154b62;
+  text-decoration: none;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: #d5def3;
+  margin-bottom: 4%;
+}
+
+.head-contains {
+  color: rgba(21, 75, 98, 0.98);
+}
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: rgb(197, 211, 217);
+  margin-bottom: 4%;
+}
+
+.ellipse-background {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #59ffbd94, rgba(255, 255, 255, 0) 75%);
+  z-index: -1;
+  top: 0;
+  opacity: 0.8;
+}
+
+@media (max-width: 800px) {
+  .ellipse-background {
+    display: none;
+  }
+}

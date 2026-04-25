@@ -1,0 +1,982 @@
+{
+  "sectors": {
+    "education": {
+      "bgSection": {
+        "firstParagraph": "At Axiom, we believe education should inspire curiosity, develop practical skills, and prepare learners for the challenges of tomorrow. Our integrated solutions combine experiential training, advanced digital technologies, and infrastructure development to enable institutions in building dynamic, future-ready learning environments.",
+        "imgUrl": "/images/sectors/education-header.png"
+      },
+      "breadcrumbs": "Education",
+      "section1": {
+        "number": "0.1",
+        "title": "Robotics & AI Learning Systems",
+        "firstParagraph": "Our modular robotics platforms engage learners with design, programming, and automation across diverse environments including ground, aerial, and underwater applications.",
+        "secondParagraph": "Our platforms help users experience diverse environments — including urban, highway, and adverse weather conditions — while instructors track key performance indicators such as reaction time, rule compliance, and hazard awareness. These tools are ideal for both new driver licensing and ongoing professional development.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Engineering Learning Systems",
+        "firstParagraph": "We bridge theoretical knowledge with practical application through advanced training tools covering mechanical, electrical, civil, and chemical engineering disciplines.",
+        "secondParagraph": "These solutions include hands-on setups that simulate real industrial systems and integrate with CAD/CAM software, simulation tools, and 3D printing technologies to facilitate design, prototyping, and testing. Fault diagnostics and process control experiments deepen understanding of system behavior and troubleshooting techniques. Smart laboratory environments incorporate Industry 4.0 concepts such as connected devices and data analytics to teach modern engineering principles.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Industrial Skills Development Systems",
+        "firstParagraph": "Developed in collaboration with industry experts, our skills development solutions provide realistic, trade-specific environments for fields such as automotive, HVAC, welding, machining, and electronics.",
+        "secondParagraph": "These systems incorporate scenario-based troubleshooting, adherence to safety protocols, and task assessments that replicate actual workplace conditions. Certification pathways align with international and local industry standards to ensure workforce readiness. Additionally, the solutions emphasize essential soft skills including teamwork and problem-solving, preparing learners for real-world challenges.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Digital Learning Technologies",
+        "firstParagraph": "Our digital solutions address the evolving needs of modern education through virtual laboratories that replicate physical experiments in science and engineering disciplines, supporting remote and hybrid learning models.",
+        "secondParagraph": "Interactive multimedia content and gamified modules enhance learner engagement and retention. Adaptive learning platforms provide real-time analytics and personalized feedback, empowering educators to tailor instruction effectively. Full integration with learning management systems ensures seamless course administration and progress tracking.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Science Lab Equipment & Infrastructure",
+        "firstParagraph": "We offer comprehensive laboratory solutions aligned with educational curricula, spanning biology, chemistry, physics, and geology.",
+        "secondParagraph": "Our portfolio includes microscopes, spectrometers, electrical circuit kits, and other essential equipment. Laboratory furniture is modular and ergonomically designed, meeting international safety standards. The setups are scalable to accommodate varying education levels from primary schools to universities. Customizable lab design and installation services enable efficient and future-proof learning environments.",
+        "space": ""
+      }
+    },
+    "engineering": {
+      "breadcrumbs": "Engineering",
+      "bgSection": {
+        "firstParagraph": "Engineering drives innovation and supports critical infrastructure across industries. At Axiom, we provide practical engineering solutions focused on technical accuracy and efficient execution. From design through deployment, we help clients improve operations, upgrade systems, and complete projects that meet current requirements and future needs.",
+        "imgUrl": "/images/sectors/enginering-header.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Turnkey Projects",
+        "firstParagraph": "We deliver turnkey projects covering every phase — from initial concept and feasibility studies through engineering, procurement, construction, and commissioning. ",
+        "secondParagraph": "Our teams manage the entire process, coordinating internally or with trusted partners to ensure projects finish on schedule, meet quality standards, and minimize client involvement in vendor management. This approach reduces risk and delivers fully operational systems ready for immediate use.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Installation & Commissioning",
+        "firstParagraph": "We offer a range of engineering services supporting plant design, upgrades, and troubleshooting.",
+        "secondParagraph": "Whether it’s electrical control panels, mechanical assemblies, or automation systems, we perform precise setup, thorough testing, and safety checks. This reduces downtime, accelerates project timelines, and provides clients with reliable systems, complete documentation, and user training for smooth operation.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Engineering Services",
+        "firstParagraph": "We offer a range of engineering services supporting plant design, upgrades, and troubleshooting.",
+        "secondParagraph": "This includes electrical and mechanical design, automation programming (PLC, SCADA), civil engineering support, and instrumentation planning. Whether for new builds or system retrofits, we deliver solutions aligned with technical specifications, industry standards, and regulatory requirements.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Engineering Consultancy",
+        "firstParagraph": "Our consultancy services provide practical advice for planning, risk assessment, and compliance.",
+        "secondParagraph": "We perform audits, feasibility studies, and system reviews, helping clients make informed decisions on upgrades, maintenance, and cost control. We focus on aligning engineering work with operational goals, safety standards, and industry regulations.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "System Integration",
+        "firstParagraph": "We integrate hardware, software, and network systems into unified platforms that improve operational efficiency and visibility.",
+        "secondParagraph": "Our consultancy services provide practical advice for planning, risk assessment, and compliance.",
+        "space": ""
+      }
+    },
+    "logistics": {
+      "breadcrumbs": "Logistics",
+      "bgSection": {
+        "firstParagraph": "Logistics is critical for safe, efficient, and reliable supply chain operations. At Axiom, we provide end-to-end logistics solutions that drive operational excellence, reduce risks, and enhance workforce capabilities in complex supply chains. Our services combine technology, data integration, and training to optimize every step — from asset tracking and transportation to warehousing and terminal operations — improving operational visibility, reducing risks, and boosting productivity across the entire logistics network.",
+        "imgUrl": "/images/sectors/Mask_group2.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Asset Tracking and Predictive Maintenance",
+        "firstParagraph": "We implement advanced tracking platforms that monitor the location, status, and condition of assets in real-time.",
+        "secondParagraph": "Using predictive maintenance analytics, we help clients anticipate equipment failures and schedule repairs proactively, reducing downtime and maintenance costs.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Secure Data Exchange and Integration",
+        "firstParagraph": "Our field engineers handle installation and commissioning to ensure systems work as intended on-site.",
+        "secondParagraph": "We provide secure communication platforms and integrate telematics, IoT sensors, and SCADA systems to enable real-time operational control and information sharing.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Port and Terminal Operations",
+        "firstParagraph": "Our solutions support port and terminal management by optimizing cargo handling, crane operations, and yard logistics.",
+        "secondParagraph": "We apply process automation and data analytics to improve throughput, safety, and resource allocation, helping terminals run more efficiently.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Workforce Training and Skill Development",
+        "firstParagraph": "We offer targeted training programs across logistics disciplines — including supply chain management, heavy equipment operation, and safety protocols.",
+        "secondParagraph": "Our courses combine theoretical knowledge with practical exercises, preparing teams to meet industry standards and operational demands.",
+        "space": ""
+      }
+    },
+    "manufacturing": {
+      "breadcrumbs": "Manufacturing",
+      "bgSection": {
+        "firstParagraph": "Modern manufacturing is evolving through automation, connectivity, and data-driven decision-making. At Axiom, we help industries transition to intelligent operations by providing end-to-end solutions that integrate advanced technologies with core engineering principles. From automation and control to IIoT platforms and digital production environments, we help manufacturers improve efficiency, reduce downtime, and build resilient, future-ready operations — with solutions that strengthen both systems and workforce capability.",
+        "imgUrl": "/images/sectors/Mask_group4.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Advanced Manufacturing Solutions",
+        "firstParagraph": "We design and implement tailored smart manufacturing systems, including robotics integration, quality control platforms, and real-time production monitoring.",
+        "secondParagraph": "Our teams support digital maturity assessments, deployment of digital twin models, and integration of predictive maintenance and lean manufacturing practices. These solutions give manufacturers better control over their operations and enable scalable, data-driven improvements.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "CNC and Digital Manufacturing",
+        "firstParagraph": "We provide CNC machining and digital fabrication solutions, supporting both traditional subtractive manufacturing and additive processes.",
+        "secondParagraph": "Our services include G-code programming, tool path optimization, and CAD/CAM platform integration for streamlined part design and production. These solutions prepare teams to work efficiently in digitally enabled production environments while supporting continuous process improvement and traceability.",
+        "space": ""
+      }
+    },
+    "transportation": {
+      "breadcrumbs": "Transportation",
+      "bgSection": {
+        "firstParagraph": "Transportation systems are central to national infrastructure and public safety — requiring efficient planning, reliable technology, and skilled personnel. At Axiom, we support the sector with engineering services, control system integration, risk management, and workforce development across road, rail, air, and maritime domains. We help public and private organizations modernize operations, enhance safety, and prepare their teams through digital platforms and hands-on training — including simulation where needed.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-preview.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Light Vehicle Simulators",
+        "firstParagraph": "We support driver education and professional readiness with solutions that replicate real-world traffic conditions and scenarios.",
+        "secondParagraph": "Our platforms help users experience diverse environments — including urban, highway, and adverse weather conditions — while instructors track key performance indicators such as reaction time, rule compliance, and hazard awareness. These tools are ideal for both new driver licensing and ongoing professional development.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Heavy Vehicle and Fleet Systems",
+        "firstParagraph": "For heavy transport and logistics operations, we offer solutions that improve driver skills, fleet efficiency, and safety compliance.",
+        "secondParagraph": "Operators can train in advanced handling techniques, trailer maneuvering, fuel management, and cargo protocols. We also assist clients with vehicle monitoring systems, route optimization, and regulatory alignment for commercial fleets.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Public Transport Operations",
+        "firstParagraph": "City-based transport requires consistency, passenger safety, and route adherence.",
+        "secondParagraph": "We deliver tools that simulate real transit conditions and support operational readiness for buses, trams, and metro systems. Drivers and operators can train in crowd handling, schedule management, and emergency response, reducing the risks and costs of on-road training.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Emergency Response Driving",
+        "firstParagraph": "Emergency vehicle operators face complex, high-pressure environments.",
+        "secondParagraph": "Our training tools prepare drivers of ambulances, fire trucks, and police vehicles to navigate traffic safely, manage priority routes, and respond effectively under stress. These platforms are designed to improve decision-making, coordination, and safety during real-time incident response.",
+        "space": ""
+      }
+    },
+    "informationTechnology": {
+      "breadcrumbs": "Information Technology",
+      "bgSection": {
+        "firstParagraph": "Technology is the backbone of modern operations, learning, and innovation — enabling faster decisions, stronger security, and smarter systems. At Axiom, we deliver scalable IT solutions that support digital transformation, software development, data security, and AI integration. Whether building platforms, protecting infrastructure, or enabling virtual experiences, we help clients operate with greater efficiency, resilience, and intelligence in a rapidly changing digital landscape.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "IT and Development Solutions",
+        "firstParagraph": "We provide full-cycle development and infrastructure services, including custom software, cloud deployments, system upgrades, and enterprise integration.",
+        "secondParagraph": "Our teams apply agile methodologies, DevOps practices, and modern frameworks to deliver flexible, high-performance solutions across industries. From platform design to database optimization, we enable secure, scalable IT environments that support long-term growth.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Information Security",
+        "firstParagraph": "Our cybersecurity services protect digital assets from internal and external threats.",
+        "secondParagraph": "We design network security architectures, configure firewalls and endpoints, and perform vulnerability assessments. Continuous monitoring, incident response planning, and compliance alignment (e.g., ISO 27001, NIST, GDPR) ensure that organizations maintain operational continuity and regulatory readiness.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Virtual Solutions",
+        "firstParagraph": "We support digital learning and remote operations through cloud-based and virtual environments.",
+        "secondParagraph": "Our services include interactive labs, 3D simulations, VDI systems, and LMS integrations. These platforms provide flexible access to resources, improve engagement, and enable real-time collaboration — ideal for education, training, and distributed teams.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "AI Solutions",
+        "firstParagraph": "We develop AI-driven systems that enhance automation, analytics, and decision-making.",
+        "secondParagraph": "Our solutions include predictive models, intelligent assistants, and personalized learning tools — tailored to specific industry and user needs. With a focus on security, transparency, and practical deployment, we help clients turn data into actionable insight and innovation.",
+        "space": ""
+      }
+    },
+    "oilGas": {
+      "breadcrumbs": "Oil & Gas",
+      "bgSection": {
+        "firstParagraph": "The oil and gas sector operates in high-risk, high-value environments that require technical precision, operational reliability, and strong safety practices. At Axiom, we support upstream, midstream, and downstream operations with integrated solutions that combine engineering services, control systems, digital tools, and specialized workforce training. We deliver reliable, sector-specific support that improves safety, enhances performance, and ensures compliance across the entire oil and gas value chain.",
+        "imgUrl": "/images/sectors/oil-gas.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Drilling and Production Support",
+        "firstParagraph": "We provide technology and engineering support for both onshore and offshore drilling environments.",
+        "secondParagraph": "This includes system integration for control rooms, instrumentation setup, safety interlocks, and monitoring solutions. Our services also cover digital tools for well data tracking, pressure monitoring, and field communications — helping operators maintain control, reduce downtime, and respond effectively to operational conditions.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Process Control and Plant Operations",
+        "firstParagraph": "For refining, gas treatment, and petrochemical facilities, we offer control system design, integration, and optimization services.",
+        "secondParagraph": "Our teams help implement and maintain SCADA, DCS, and PLC systems, ensuring stable and secure plant operations. We also support process diagnostics, alarm management, and energy efficiency improvements — aligning with HSE standards and operational best practices.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Hydraulic Systems and Infrastructure",
+        "firstParagraph": "Hydraulic control plays a critical role in drilling rigs, pipeline systems, and processing plants.",
+        "secondParagraph": "We provide solutions for hydraulic system setup, diagnostics, and maintenance, including fluid regulation, actuator control, and safety valve integration. Whether for surface control systems or downhole tools, we help ensure reliable, leak-free operation in demanding environments.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Workforce Training and Operational Readiness",
+        "firstParagraph": "We offer targeted training programs that address the unique risks and technical demands of the oil and gas industry.",
+        "secondParagraph": "From equipment handling and safety protocols to control system operation and emergency response, our training is aligned with global industry standards. Simulators and digital modules are included where appropriate, allowing teams to practice real-world tasks in a safe and controlled environment.",
+        "space": ""
+      }
+    },
+    "WaterandElectricityPlants": {
+      "breadcrumbs": "Water and Electricity Plants",
+      "bgSection": {
+        "firstParagraph": "Axiom delivers reliable and secure solutions to support critical water and power infrastructure worldwide.",
+        "imgUrl": "/images/sectors/oil-gas.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Water Treatment and Desalination Plants",
+        "firstParagraph": "We enhance the efficiency and reliability of water purification and desalination processes, ensuring consistent delivery of clean, safe water while meeting stringent regulatory standards.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Power Generation Plants",
+        "firstParagraph": "Our advanced technologies and training systems enable power plants to optimize operations, improve performance, and strengthen defenses against evolving cyber-physical threats.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Electrical Grids and Distribution Networks",
+        "firstParagraph": "We design and implement resilient control systems and comprehensive cybersecurity strategies to safeguard electrical grids, ensuring stable and uninterrupted power distribution.",
+        "space": ""
+      }
+    },
+    "defenseSolutions": {
+      "breadcrumbs": "Defense Solutions",
+      "bgSection": {
+        "firstParagraph": "Axiom provides reliable solutions that help military forces train effectively, communicate securely, and operate efficiently. Our training simulators prepare personnel for real-world challenges, while our secure communication systems protect critical information. By integrating advanced technologies, we support military operations with improved awareness and faster response, helping forces stay ready and effective in today’s complex environment."
+      }
+    }
+  },
+  "products": {
+    "robotics": {
+      "breadcrumbs": "Robotics",
+      "bgSection": {
+        "firstParagraph": "Robotics solutions are designed to inspire innovation and build practical skills in automation, coding, and engineering. These platforms provide immersive learning experiences that combine theoretical knowledge with hands-on experimentation. Suitable for a wide range of users—from students to researchers—our robotics products bridge the gap between classroom concepts and real-world applications. By integrating programmable hardware, sensor technologies, and supportive simulation tools, learners develop the problem-solving abilities and technical fluency necessary for success in future-focused industries.",
+        "imgUrl": "/images/products/robotics.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Ground Robotics",
+        "firstParagraph": "Ground robotics systems introduce learners to the mechanics and logic of mobile autonomous systems.",
+        "secondParagraph": "These platforms promote project-based learning, enabling users to build, program, and test ground-based robotic vehicles. Equipped with sensors for obstacle detection and navigation, they offer practical insights into key concepts such as path planning, locomotion, and control systems. Applications simulate real-world scenarios like warehouse automation, agricultural robotics, and disaster response, making them ideal for engineering programs and STEM curricula focused on robotics innovation and system design.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Aerial Robotics",
+        "firstParagraph": "Aerial robotics platforms bring drone technology into classrooms and labs, allowing learners to explore UAV design, flight control, and data collection techniques.",
+        "secondParagraph": "These systems often include GPS modules, gyroscopic stabilization, onboard cameras, and remote-control features for both manual and autonomous flight. Targeted at fields like logistics, environmental monitoring, and emergency services, aerial robotics products teach integration of software and hardware to address complex challenges. Real-world simulations such as search-and-rescue missions and land surveys offer hands-on experience with this rapidly growing technology.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Underwater Robotics",
+        "firstParagraph": "Underwater robotics systems provide opportunities to explore marine environments through remotely operated vehicles (ROVs).",
+        "secondParagraph": "Designed for educational and research applications, these platforms simulate underwater missions such as inspection, exploration, and environmental data collection. Equipped with waterproof enclosures, thrusters, cameras, and sensors for depth and temperature, they offer practical training in underwater navigation and robotics control. These systems are ideal for marine engineering, biology, and environmental science programs, fostering understanding of aquatic ecosystems while building core competencies in robotics assembly, mechanics, and sensor integration.",
+        "space": ""
+      }
+    },
+    "simulation": {
+      "breadcrumbs": "Simulation",
+      "bgSection": {
+        "firstParagraph": "Simulation-based training is revolutionizing education and workforce development by delivering immersive, hands-on experiences in a controlled, risk-free environment. These systems replicate real-world scenarios, enabling learners and professionals to build technical skills, reinforce safety practices, and prepare for complex job roles across industries. Our simulators are highly realistic, customizable, and aligned with global training standards, making them ideal for schools, training centers, and enterprises aiming to produce job-ready individuals equipped for demanding environments.",
+        "imgUrl": "/images/products/simulation.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Heavy Equipment Simulators",
+        "firstParagraph": "Heavy Equipment Simulators offer a practical and safe platform for training in the operation of machinery such as excavators, bulldozers, cranes, loaders, and graders.",
+        "secondParagraph": "Learners engage in lifelike construction site scenarios that build confidence, reinforce operational skills, and instill strict adherence to safety protocols. These simulators incorporate motion platforms, real-time physics, and detailed visuals to mimic equipment behavior with precision. They are essential for vocational programs, reducing training costs, minimizing risk, and ensuring new operators are competent and confident before stepping onto actual worksites.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Light Vehicle Simulators",
+        "firstParagraph": "Light Vehicle Simulators help learners master driving techniques for cars, small trucks, and motorcycles in a safe, digital environment.",
+        "secondParagraph": "With multiple road conditions, traffic scenarios, and hazard perception challenges, these simulators prepare users for real-life driving tests and road safety. Training includes maneuvering, parking, defensive driving, and emergency response, making them a vital tool for driver education programs. Institutions and driving schools benefit from better-trained drivers, while learners gain valuable practice without the risk or expense of on-road training.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Heavy Vehicle Simulators",
+        "firstParagraph": "Heavy Vehicle Simulators are built for the training of operators handling buses, freight trucks, long-haul vehicles, and logistics fleets.",
+        "secondParagraph": "These simulators offer immersive training experiences, incorporating vehicle dynamics, realistic road networks, and customizable load conditions. Trainees learn to handle tight turns, adverse weather, long-haul fatigue, and emergency procedures. Fleet operators benefit from reduced accident rates, lower fuel costs, and improved driver retention. These tools ensure that heavy vehicle operators meet industry regulations while maintaining high safety and efficiency standards.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Oil and Gas Simulators",
+        "firstParagraph": "Oil and Gas Simulators replicate complex, high-risk environments such as offshore drilling rigs, control rooms, and pipeline systems.",
+        "secondParagraph": "They are used to train engineers, technicians, and operators in real-time operations, emergency response, and process safety. Learners gain hands-on experience with drilling operations, pressure control, valve systems, and risk mitigation, all within a controlled virtual environment. These simulators are vital for energy sector organizations aiming to enhance workforce safety, regulatory compliance, and operational reliability in high-stakes environments.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Welding Simulators",
+        "firstParagraph": "Welding Simulators provide a secure and cost-effective way to teach welding techniques like MIG, TIG, and stick welding.",
+        "secondParagraph": "Through realistic visual feedback, haptic sensors, and scoring systems, learners develop muscle memory, hand-eye coordination, and safety awareness without consuming materials or risking injury. These systems are ideal for vocational institutions and technical colleges, allowing students to practice repeatedly and build core competencies before transitioning to live welding booths. The result is a highly skilled graduate who can meet industry quality and safety expectations from day one.",
+        "space": ""
+      }
+    },
+    "engineeringLearningSystems": {
+      "breadcrumbs": "Engineering Learning Systems",
+      "bgSection": {
+        "firstParagraph": "Our Engineering Learning Systems bridge the gap between theory and real-world engineering practice by providing immersive, hands-on experiences across multiple engineering disciplines. These interactive platforms foster critical thinking, problem-solving, and technical skills essential for modern industry. By integrating simulation, experimentation, and analysis, the systems prepare students and professionals to confidently address engineering challenges with precision and innovative solutions.",
+        "imgUrl": "/images/products/simulation.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Electrical Systems",
+        "firstParagraph": "Electrical Systems Learning platforms provide comprehensive training in circuit design, power distribution, and control technologies. Learners perform practical experiments involving wiring, troubleshooting, and real-time system analysis to deepen their understanding of electrical principles and safety standards.",
+        "secondParagraph": "Covering topics from basic electronics to advanced renewable energy, these platforms equip users with skills applicable in telecommunications, power generation, and electronics manufacturing.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Mechanical Systems",
+        "firstParagraph": "Mechanical Systems Learning solutions focus on practical knowledge in mechanics, material science, and thermodynamics. Using simulation-based experiments and physical models, learners explore machine design, stress analysis, and mechanical maintenance. ",
+        "secondParagraph": "These platforms support proficiency in CAD software, 3D modeling, and mechanical problem-solving, preparing users for careers in manufacturing, automotive, and aerospace industries.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Mechatronics and Automation Systems",
+        "firstParagraph": "Mechatronics and Automation Systems combine mechanical engineering, electronics, and computer science to deliver an integrated learning experience.",
+        "secondParagraph": "Learners design, build, and program automated systems and robotic applications through hands-on projects involving sensors, actuators, PLCs, and embedded systems. This multidisciplinary training supports skills needed in smart manufacturing and robotics fields.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Chemical Systems",
+        "firstParagraph": "Chemical Systems Learning environments focus on practical chemical engineering aspects such as process simulation, reaction dynamics, and safety protocols. Virtual experimentation covers chemical processes, material properties, and environmental controls. ",
+        "secondParagraph": "Students develop skills in process optimization, hazardous material handling, and quality control, preparing them for industries like pharmaceuticals, petrochemicals, and environmental engineering.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Industrial Systems",
+        "firstParagraph": "Industrial Systems Learning platforms emphasize optimizing manufacturing processes, supply chain logistics, and quality assurance. Learners analyze production workflows, apply lean manufacturing principles, and engage with process control technologies. ",
+        "secondParagraph": "These systems prepare students for roles in industrial management, production planning, and maintenance by developing skills essential for enhancing productivity and competitiveness.",
+        "space": ""
+      }
+    },
+    "manufacturing": {
+      "breadcrumbs": "Manufacturing",
+      "bgSection": {
+        "firstParagraph": "Our Manufacturing solutions harness cutting-edge technologies to improve production efficiency, precision, and adaptability in today’s competitive market. By integrating digital tools and automation, these systems help organizations optimize workflows, reduce waste, and respond quickly to evolving industry demands. Through immersive, practical training and advanced manufacturing platforms, learners develop the skills needed to drive innovation and operational excellence across various manufacturing sectors.",
+        "imgUrl": "/images/products/manufacturing.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Smart Manufacturing 4.0",
+        "firstParagraph": "Smart Manufacturing 4.0 introduces technologies like the Internet of Things (IoT), artificial intelligence (AI), and big data analytics to build highly interconnected and intelligent production environments. These solutions enable real-time monitoring, predictive maintenance, and automated decision-making to enhance production agility and sustainability. ",
+        "secondParagraph": "Companies using Smart Manufacturing 4.0 platforms can optimize resource use, improve product quality, and stay competitive in fast-changing markets. Training prepares learners to lead the transition to fully digitalized factories.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "CNC and Digital Manufacturing",
+        "firstParagraph": "CNC (Computer Numerical Control) and Digital Manufacturing systems provide precision machining and automated production critical to modern industry. ",
+        "secondParagraph": "Learners gain hands-on experience in CNC programming, machine operation, and digital workflow management, building skills essential for producing complex components with accuracy and efficiency. These platforms support rapid prototyping and mass production, reducing lead times and costs. Mastery of these technologies prepares learners for roles in aerospace, automotive, and other high-demand manufacturing sectors.",
+        "space": ""
+      }
+    },
+    "vocationalTrainingSolutions": {
+      "breadcrumbs": "Vocational Training Solutionss",
+      "bgSection": {
+        "firstParagraph": "At Axiom, our Vocational Training Solutions are engineered to equip organizations and technical institutions with specialized systems that reflect the realities of industrial operations. These solutions are built to align with current market demands, simulating field conditions across a range of disciplines — from electrical work and fluid power to automotive and renewable energy. Through purpose-built platforms that replicate industry tools, workflows, and safety protocols, we help clients strengthen workforce capabilities, improve operational readiness, and reduce the risk of performance gaps in critical sectors. Each system is modular, durable, and scalable — supporting skills development, certification readiness, and compliance with industry standards.",
+        "imgUrl": "/images/products/vocationalTrainingSolutions.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Electrical Systems",
+        "firstParagraph": "Our electrical training platforms support practical development in circuit implementation, control technologies, and fault response. They replicate real-world installation, maintenance, and inspection scenarios across residential, commercial, and industrial applications. ",
+        "secondParagraph": "These systems are equipped for both low- and high-voltage simulation, ensuring technical teams can prepare for a wide range of environments. Clients use these platforms to support technician upskilling, minimize on-site error rates, and ensure alignment with evolving energy infrastructure.",
+        "line": "have"
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Mechanical Systems",
+        "firstParagraph": "Mechanical systems address structural analysis, component assembly, and machinery operation across core manufacturing environments. ",
+        "secondParagraph": "Each platform reflects the tools, tolerances, and mechanical dynamics encountered in the field. They support skills in precision alignment, thermal response, and system diagnostics, helping organizations enhance the technical reliability and service capability of their teams. These systems are ideal for supporting mechanical roles in aerospace, heavy industry, and machinery servicing.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Electronics Systems",
+        "firstParagraph": "These systems provide operational exposure to analog and digital circuits, embedded controllers, and signal processing. Clients use them to simulate field conditions in diagnostics, hardware interfacing, and control integration — preparing technical teams for roles in communications, automation, and industrial electronics. ",
+        "secondParagraph": "The systems are built to support continuous updates and modular expansion as new components and technologies emerge.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Welding Systems",
+        "firstParagraph": "Welding platforms deliver realistic, simulation-based environments for arc, MIG, TIG, and other critical welding procedures. ",
+        "secondParagraph": "Designed to minimize material waste and safety risks, these systems help organizations assess and refine the precision, consistency, and compliance of their workforce. Integrated scoring and evaluation tools enable structured performance improvement in line with fabrication and construction industry standards.",
+        "line": "have"
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "HVAC Systems",
+        "firstParagraph": "HVAC systems offer complete solutions for the deployment and servicing of climate control technologies. ",
+        "secondParagraph": "Configurable for both training and operations support, the platforms include refrigeration cycles, airflow balancing, electrical diagnostics, and efficiency evaluation. They are ideal for preparing teams to meet green building standards, manage energy consumption, and ensure uninterrupted performance in commercial and industrial systems.",
+        "line": "have",
+        "space": ""
+      },
+      "section6": {
+        "number": "0.6",
+        "title": "Mining Systems",
+        "firstParagraph": "Mining training platforms address the technical and safety demands of surface and underground operations. Simulations cover extraction logistics, equipment handling, and environmental compliance — supporting workforce preparation for high-risk conditions without exposing personnel to actual site hazards.",
+        "secondParagraph": "The systems reinforce operational discipline while enabling organizations to meet regulatory and performance benchmarks.",
+        "line": "have",
+        "space": ""
+      },
+      "section7": {
+        "title": "Machining Systems",
+        "firstParagraph": "Machining solutions emphasize dimensional accuracy, tooling optimization, and programmable equipment usage.",
+        "secondParagraph": "They support training and validation in turning, milling, grinding, and multi-axis operations — both conventional and CNC-based. The platforms replicate actual workshop dynamics, ensuring that production standards and part tolerances are consistently achieved across manufacturing environments.",
+        "line": "have",
+        "space": ""
+      },
+      "section8": {
+        "number": "0.8",
+        "title": "Renewable Energy Systems",
+        "firstParagraph": "These platforms are built for deployment and servicing of solar, wind, and hybrid energy technologies. ",
+        "secondParagraph": "With realistic hardware, monitoring software, and fault injection features, they prepare technical teams to manage grid integration, maintenance protocols, and safety compliance. Organizations use these systems to support energy transition goals, upskill staff, and reduce downtime in renewable infrastructure projects.",
+        "line": "have",
+        "space": ""
+      },
+      "section9": {
+        "number": "0.9",
+        "title": "Process Control Systems",
+        "firstParagraph": "Process control systems simulate industrial automation environments across chemical, water treatment, oil & gas, and manufacturing sectors. ",
+        "secondParagraph": "The platforms cover instrumentation setup, loop tuning, alarm handling, and operational optimization. Designed with PLC, HMI, and SCADA integration, they ensure technicians are prepared for roles involving system reliability, throughput efficiency, and risk mitigation.",
+        "line": "have",
+        "space": ""
+      },
+      "section10": {
+        "number": "1.0",
+        "title": "Automation Systems",
+        "firstParagraph": "These solutions focus on the deployment and configuration of automated production environments. ",
+        "secondParagraph": "Platforms include programmable logic controllers (PLCs), robotic cells, sensor integration, and communication networks. Clients use these systems to drive workforce fluency in Industry 4.0 technologies and close performance gaps in automated assembly, packaging, and inspection tasks.",
+        "line": "have",
+        "space": ""
+      },
+      "section11": {
+        "number": "1.1",
+        "title": "Automotive Systems",
+        "firstParagraph": "Automotive platforms are tailored for vehicle diagnostics, powertrain systems, and component testing across combustion and electric drivetrains. ",
+        "secondParagraph": "With modules for CAN-bus analysis, hybrid system evaluation, and chassis alignment, they provide an end-to-end approach to technical vehicle servicing. Automotive service centers and fleet operators rely on these systems to prepare teams for rapid technological evolution in the mobility sector.",
+        "line": "have",
+        "space": ""
+      },
+      "section12": {
+        "number": "1.2",
+        "title": "Industrial Maintenance Systems",
+        "firstParagraph": "Maintenance platforms support predictive and corrective servicing of plant assets, including mechanical, electrical, and automation systems. ",
+        "secondParagraph": "Through simulation and functional hardware components, users gain experience in diagnosing faults, performing preventive maintenance, and restoring operational efficiency. The systems are ideal for supporting uptime initiatives and asset lifecycle management strategies.",
+        "line": "have",
+        "space": ""
+      },
+      "section13": {
+        "number": "1.3",
+        "title": "Fluid Power Systems",
+        "firstParagraph": "Fluid Power systems focus on the deployment, control, and troubleshooting of hydraulic and pneumatic technologies. ",
+        "secondParagraph": "They are engineered to reflect operational stress, control valve behavior, and dynamic system response. These platforms are used by OEMs and maintenance contractors to enhance performance accuracy in lifting, pressing, and motion control tasks across construction and manufacturing.",
+        "line": "have",
+        "space": ""
+      },
+      "section14": {
+        "number": "1.4",
+        "title": "Cutaways",
+        "firstParagraph": "Cutaway models provide visual and structural insight into the internal operation of engines, pumps, valves, gearboxes, and electrical systems. ",
+        "secondParagraph": "These cross-sectional displays are engineered for technical communication, upskilling, and rapid familiarity with complex assemblies. Organizations use them to onboard technicians, support field diagnostics, and enhance technical documentation and training resources."
+      }
+    },
+    "informationTechnology": {
+      "breadcrumbs": "Information Technology",
+      "bgSection": {
+        "firstParagraph": "Our Information Technology solutions are designed to empower organizations with advanced digital platforms that enhance operational efficiency and support dynamic learning environments. By leveraging innovative technologies, we deliver scalable, adaptable, and integrated systems that facilitate content delivery, user engagement, and administrative management—addressing the evolving needs of modern institutions and enterprises. These solutions provide a robust foundation for digital transformation, ensuring seamless integration with existing infrastructures and fostering continuous growth in an increasingly connected world.",
+        "imgUrl": "/images/products/informationTechnology.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Learning Management Systems (LMS)",
+        "firstParagraph": "Our LMS platforms offer comprehensive tools for the administration, documentation, tracking, and delivery of educational or training programs. ",
+        "secondParagraph": "Built for flexibility and scalability, these systems support personalized learning pathways, real-time analytics, and multi-format content integration. Designed to streamline operational workflows and enhance user experience, our LMS solutions help organizations efficiently manage learning initiatives, monitor progress, and optimize outcomes across diverse user groups.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Virtual Labs and Simulation Platforms",
+        "firstParagraph": "We provide immersive virtual environments that replicate practical scenarios, enabling users to engage with complex concepts and processes remotely. ",
+        "secondParagraph": "These platforms facilitate experiential interaction without physical constraints, allowing for flexible, repeatable practice in fields such as science, engineering, and technology. By combining realistic simulation with intuitive interfaces, our solutions enhance comprehension, skill development, and operational readiness across various disciplines.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Digital Content Delivery and Collaboration Tools",
+        "firstParagraph": "Our digital platforms enable seamless distribution and management of multimedia content, supporting interactive communication and collaboration among users. ",
+        "secondParagraph": "Equipped with tools for content creation, sharing, and real-time engagement, these systems foster dynamic learning and operational ecosystems. They empower organizations to connect stakeholders, encourage knowledge exchange, and drive productivity in distributed and hybrid environments.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Gamification and Artificial Intelligence Solutions",
+        "firstParagraph": "By integrating gamified elements and AI-driven analytics, our solutions elevate user engagement and personalize experience through adaptive content delivery.  ",
+        "secondParagraph": "Gamification techniques motivate participation and reinforce learning objectives, while AI enhances assessment, feedback, and progression tracking. These innovative tools support behavior-driven learning and continuous improvement, preparing users for complex challenges in evolving digital landscapes.",
+        "space": ""
+      }
+    },
+    "scienceLabEquipment": {
+      "breadcrumbs": "Science Lab Equipment",
+      "bgSection": {
+        "firstParagraph": "Our Science Lab Equipment offerings are crafted to support hands-on, experiential learning in scientific disciplines. What we provide equips educational institutions with the tools and environments essential for fostering curiosity, experimentation, and discovery. By supplying advanced, reliable equipment and furniture, we ensure that learners can safely and effectively engage in scientific investigations across biology, chemistry, physics, and geology, bridging theory with practice in well-designed lab spaces.",
+        "imgUrl": "/images/products/simulation.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Biology Lab Equipment",
+        "firstParagraph": "Biology Lab Equipment includes microscopes, specimen kits, and various tools designed to facilitate the exploration of life sciences.",
+        "secondParagraph": "What we provide allows learners to study cellular structures, anatomy, and ecosystems through practical, hands-on investigations. These resources enhance understanding of complex biological processes and promote scientific inquiry, preparing students for careers in healthcare, research, and environmental sciences.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Chemistry Lab Equipment",
+        "firstParagraph": "Our Chemistry Lab Equipment features essential apparatus such as glassware, chemical reagents, and safety gear, enabling safe and effective experimentation with chemical reactions and processes.  ",
+        "secondParagraph": "What we provide ensures that learners can perform quantitative and qualitative analysis with precision, gaining practical experience in laboratory techniques while adhering to safety protocols. This equipment supports curriculum goals and prepares students for further studies or careers in chemical engineering, pharmaceuticals, and industrial chemistry.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Physics Lab Equipment",
+        "firstParagraph": "Physics Lab Equipment offers a wide range of instruments and experimental setups that allow learners to explore fundamental principles such as mechanics, electricity, magnetism, and optics.",
+        "secondParagraph": "What we provide encourages hands-on experimentation, helping students visualize and quantify physical phenomena. These tools are vital for developing analytical skills and a deep comprehension of physics, serving as a foundation for careers in engineering, research, and applied sciences.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Geology Lab Equipment",
+        "firstParagraph": "Geology Lab Equipment supports the study of earth sciences with tools for rock and mineral analysis, soil testing, and geological mapping.  ",
+        "secondParagraph": "What we provide enables learners to engage with earth materials directly, fostering an appreciation for geological processes and environmental factors. This equipment is essential for academic programs focused on natural resources, environmental management, and earth system sciences.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Lab Furniture",
+        "firstParagraph": "Ergonomically designed Lab Furniture is critical for creating safe, functional, and efficient laboratory environments.  ",
+        "secondParagraph": "What we provide includes benches, storage units, fume hoods, and seating, all tailored to meet the specific needs of scientific disciplines. Quality lab furniture enhances workflow, supports safety standards, and contributes to an optimal learning atmosphere where students can focus on experimentation and discovery.",
+        "space": ""
+      }
+    }
+  },
+  "services": {
+    "informationTechnology": {
+      "breadcrumbs": "Information Technology",
+      "bgSection": {
+        "firstParagraph": "Technology is the backbone of modern operations, learning, and innovation — enabling faster decisions, stronger security, and smarter systems. At Axiom, we deliver scalable IT solutions that support digital transformation, software development, data security, and AI integration. Whether building platforms, protecting infrastructure, or enabling virtual experiences, we help clients operate with greater efficiency, resilience, and intelligence in a rapidly changing digital landscape.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "IT and Development Solutions",
+        "firstParagraph": "We provide full-cycle development and infrastructure services, including custom software, cloud deployments, system upgrades, and enterprise integration.",
+        "secondParagraph": "Our teams apply agile methodologies, DevOps practices, and modern frameworks to deliver flexible, high-performance solutions across industries. From platform design to database optimization, we enable secure, scalable IT environments that support long-term growth.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Information Security",
+        "firstParagraph": "Our cybersecurity services protect digital assets from internal and external threats.",
+        "secondParagraph": "We design network security architectures, configure firewalls and endpoints, and perform vulnerability assessments. Continuous monitoring, incident response planning, and compliance alignment (e.g., ISO 27001, NIST, GDPR) ensure that organizations maintain operational continuity and regulatory readiness.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Virtual Solutions",
+        "firstParagraph": "We support digital learning and remote operations through cloud-based and virtual environments.",
+        "secondParagraph": "Our services include interactive labs, 3D simulations, VDI systems, and LMS integrations. These platforms provide flexible access to resources, improve engagement, and enable real-time collaboration — ideal for education, training, and distributed teams.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "AI Solutions",
+        "firstParagraph": "We develop AI-driven systems that enhance automation, analytics, and decision-making.",
+        "secondParagraph": "Our solutions include predictive models, intelligent assistants, and personalized learning tools — tailored to specific industry and user needs. With a focus on security, transparency, and practical deployment, we help clients turn data into actionable insight and innovation.",
+        "space": ""
+      }
+    },
+    "cyberSecurity": {
+      "breadcrumbs": "Cyber Security",
+      "bgSection": {
+        "firstParagraph": "We deliver enterprise-level cybersecurity and IT services leveraging leading technologies and standards. Firewalls, antivirus software, encryption, and intrusion detection systems are all crucial for preventing unauthorized access and mitigating risks.",
+        "imgUrl": "/images/sectors/cyber-security.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Compliance-Driven Security",
+        "firstParagraph": "Aligned with global standards including IEC 62443, ISO 27001, and NIST frameworks.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Incident Response and SOC Design",
+        "firstParagraph": "Rapid response planning, threat intelligence, and Security Operations Center (SOC) architecture.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Managed Security Services (MSS)",
+        "firstParagraph": "Continuous monitoring, threat detection, and incident response with a compliance-first approach.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Vulnerability Assessment and Penetration Testing",
+        "firstParagraph": ": Identifying and addressing system and network weaknesses to meet security and audit requirements.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Cloud Security",
+        "firstParagraph": "Securing cloud-based infrastructure and data in accordance with compliance mandates.",
+        "line": "have",
+        "space": ""
+      },
+      "section6": {
+        "number": "0.6",
+        "title": "Endpoint Protection",
+        "firstParagraph": "Safeguarding devices such as laptops, desktops, and mobile devices against unauthorized access and malware.",
+        "line": "have",
+        "space": ""
+      },
+      "section7": {
+        "number": "0.7",
+        "title": "Security Awareness and Compliance Training",
+        "firstParagraph": "Empowering teams to recognize and respond to threats while meeting regulatory obligations.",
+        "space": ""
+      }
+    },
+    "SmartManufacturing": {
+      "breadcrumbs": "SmartManufacturing",
+      "bgSection": {
+        "firstParagraph": "We offer comprehensive services to help industries adopt intelligent, connected, and automated systems. Our solutions optimize production, improve operational efficiency, and enable data-driven decision-making through advanced automation and secure system design.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Digital maturity evaluations, assessments, and roadmaps",
+        "firstParagraph": "Evaluate your current digital capabilities and create tailored strategies to advance your industry 4.0 journey effectively.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Automation systems, robotics, PLC/HMI/SCADA deployments",
+        "firstParagraph": "Implement cutting-edge automation technologies and control systems to streamline manufacturing processes and increase productivity.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "IIoT industrial data platforms and data-driven analytics",
+        "firstParagraph": "Leverage Industrial Internet of Things (IIoT) platforms and analytics tools to gain real-time insights and optimize operations.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Digital twin design, simulation, and system optimization",
+        "firstParagraph": "Develop digital replicas of physical assets and processes to simulate scenarios, predict outcomes, and improve performance.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Secure-by-design architecture for industrial systems",
+        "firstParagraph": "Ensure cybersecurity is integrated from the start, protecting critical infrastructure from evolving threats.",
+        "line": "have",
+        "space": ""
+      },
+      "section6": {
+        "number": "0.6",
+        "title": "Integration across OT, data analytics, and control platforms",
+        "firstParagraph": "Seamlessly connect operational technology with data analytics and control systems for comprehensive visibility and control.",
+        "space": ""
+      }
+    },
+    "TransportationandMobility": {
+      "breadcrumbs": "Transportation and Mobility",
+      "bgSection": {
+        "firstParagraph": "We provide secure, reliable engineering and integration services tailored to the transportation sector. Our solutions enhance operational safety, cyber resilience, and efficient management of transportation infrastructure.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Engineering services and system integrations",
+        "firstParagraph": "Design and implement complex transportation systems to improve coordination, reliability, and performance.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Secure control systems and operational monitoring",
+        "firstParagraph": "Deploy advanced control and monitoring systems to protect infrastructure and ensure real-time situational awareness.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Cyber risk assessment and protection strategies for transportation",
+        "firstParagraph": "Identify vulnerabilities and implement robust cybersecurity measures to safeguard critical transportation networks.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Integration of SCADA, telematics, and operational infrastructure",
+        "firstParagraph": "Combine supervisory control systems with telematics for enhanced data flow and operational control.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Digital mobility planning, simulation, and lifecycle support",
+        "firstParagraph": "Use advanced digital tools to model, plan, and optimize transportation infrastructure and operations.",
+        "line": "have",
+        "space": ""
+      },
+      "section6": {
+        "number": "0.6",
+        "title": "Interoperability across IT, OT, and operational domains",
+        "firstParagraph": "Ensure seamless communication and collaboration between information technology, operational technology, and other systems.",
+        "space": ""
+      }
+    },
+    "EngineeringandSystemsIntegration": {
+      "breadcrumbs": "Engineering and Systems Integration",
+      "bgSection": {
+        "firstParagraph": "Our multidisciplinary engineering services deliver customized solutions that integrate, optimize, and secure industrial systems. We manage projects from concept through commissioning with a focus on reliability and efficiency.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Electrical and mechanical integration tailored for industrial environments",
+        "firstParagraph": "Design and implement integrated electrical and mechanical systems that meet specific operational requirements.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Infrastructure diagnostics and system assessments",
+        "firstParagraph": "Conduct comprehensive evaluations to detect potential issues and enhance system performance.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Turnkey project delivery from design to completion",
+        "firstParagraph": "Provide end-to-end project management, including design, installation, testing, and commissioning.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Installation and commissioning of industrial systems",
+        "firstParagraph": "Ensure proper setup and startup of systems to meet performance and safety standards.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Troubleshooting, diagnostics, and ongoing maintenance support",
+        "firstParagraph": "Offer expert support services to maintain system reliability and quickly resolve issues.",
+        "line": "have",
+        "space": ""
+      },
+      "section6": {
+        "number": "0.6",
+        "title": "Technical consultation for system upgrades and integrations",
+        "firstParagraph": "Advise on modernization efforts to keep systems current with technological and security advancements.",
+        "line": "have",
+        "space": ""
+      },
+      "section7": {
+        "number": "0.7",
+        "title": "Engineering solutions aligned with cybersecurity and automation standards",
+        "firstParagraph": "Deliver compliant solutions that incorporate the latest in automation and cybersecurity best practices.",
+        "space": ""
+      }
+    },
+    "Logistics": {
+      "breadcrumbs": "Logistics",
+      "bgSection": {
+        "firstParagraph": "We provide innovative logistics solutions that transform data into actionable insights, improving safety, efficiency, and operational control across supply chains.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Predictive platforms for asset tracking and maintenance",
+        "firstParagraph": "Use predictive analytics to anticipate maintenance needs and maximize asset uptime.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Secure data exchange across transportation and logistics networks",
+        "firstParagraph": "Facilitate safe, reliable communication to protect sensitive operational information.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Integration of telematics, IoT, and SCADA systems for operational control",
+        "firstParagraph": "Combine data from multiple sources for comprehensive visibility and management of logistics operations.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Skill-based training simulators for construction, heavy equipment, and mining",
+        "firstParagraph": "Enhance workforce readiness with realistic simulators tailored to industry-specific equipment and scenarios.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Port logistics, handling, and terminal operations simulators for skill-based training",
+        "firstParagraph": "Deliver scenario-based training that improves efficiency and safety in port and terminal operations.",
+        "line": "have",
+        "space": ""
+      },
+      "section6": {
+        "number": "0.6",
+        "title": "Safety-focused efficiency training and scenario-based solutions for logistics operations",
+        "firstParagraph": "Develop practical training programs designed to increase operational safety and effectiveness.",
+        "space": ""
+      }
+    },
+    "Training": {
+      "breadcrumbs": "Training",
+      "bgSection": {
+        "firstParagraph": "Our training programs equip the workforce with essential skills to meet industry demands, ensuring proficiency across multiple technical disciplines.",
+        "imgUrl": "/images/sectors/Mask_group-removebg-previewx.png"
+      },
+      "section1": {
+        "number": "0.1",
+        "title": "Electrical, mechanical, and electronics technical skills",
+        "firstParagraph": "Provide hands-on training to build foundational and advanced skills in electrical and mechanical systems.",
+        "line": "have",
+        "space": ""
+      },
+      "section2": {
+        "number": "0.2",
+        "title": "Automation and safety technical skills",
+        "firstParagraph": "Prepare workers to safely operate and maintain automated systems in compliance with safety standards.",
+        "line": "have",
+        "space": ""
+      },
+      "section3": {
+        "number": "0.3",
+        "title": "Transportation technical skills",
+        "firstParagraph": "Train personnel in transportation systems management to enhance operational efficiency and safety.",
+        "line": "have",
+        "space": ""
+      },
+      "section4": {
+        "number": "0.4",
+        "title": "Information technology and cybersecurity technical skills",
+        "firstParagraph": "Develop IT and cybersecurity capabilities critical to protecting industrial environments.",
+        "line": "have",
+        "space": ""
+      },
+      "section5": {
+        "number": "0.5",
+        "title": "Logistics technical skills",
+        "firstParagraph": "Equip teams with practical knowledge for managing logistics and supply chain operations effectively.",
+        "space": ""
+      }
+    }
+  }
+}

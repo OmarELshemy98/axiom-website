@@ -1,0 +1,518 @@
+/* src/css/navbar.css */
+
+/* ==================================== */
+/* 1. General Navbar Styles */
+/* ==================================== */
+body {
+  position: relative;
+  font-family: "Inter", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  background: linear-gradient(200deg, #080a0e 10.37%, #425374 164.7%);
+  backdrop-filter: blur(5px);
+  position: fixed;
+  top: 0;
+  position: relative;
+  width: 100%;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1% 7% !important;
+  white-space: nowrap;
+  z-index: 9999;
+}
+
+.logo-container {
+  width: 200px;
+  margin: auto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar .sections {
+  color: #fff;
+  font-size: 18px;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  white-space: nowrap;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  line-height: 20px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  white-space: nowrap;
+}
+
+.navbar ul li {
+  text-align: center;
+  font-size: 1.13rem;
+  margin: 0;
+  /* position: relative; */
+  height: auto;
+  white-space: nowrap;
+}
+
+/* ==================================== */
+/* 2. Home Page Specific Navbar */
+/* ==================================== */
+.navbar.home-page-navbar {
+  flex-direction: column; /* Stacks logo and links vertically */
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  position: absolute !important;
+  background: transparent;
+  padding: 40px 7% !important;
+  white-space: nowrap;
+}
+
+.navbar.home-page-navbar .top-row-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* width: 200px;
+    margin-right: 150px;     */
+}
+
+.navbar.home-page-navbar .bottom-row-links {
+  display: flex;
+  justify-content: center; /* Centers the links and contact info */
+  width: 100%;
+  padding: 0;
+}
+
+.navbar.home-page-navbar .sections {
+  justify-content: center; /* Centers the links and contact info inside the sections container */
+  flex-grow: 1;
+}
+
+/* ==================================== */
+/* 3. Scrolled Navbar Styles */
+/* ==================================== */
+.navbar.scrolled {
+  background-color: rgba(28, 33, 43, 0.9) !important;
+  backdrop-filter: blur(5px);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ==================================== */
+/* The rest of the styles remain unchanged */
+/* ==================================== */
+.navbar .btn-custom {
+  line-height: 12px;
+  color: white;
+  border: none;
+  top: -3px;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.navbar .call {
+  color: #fff;
+  text-align: center;
+  font-size: 1.0625rem;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 2.25rem; /* 211.765% */
+  white-space: nowrap;
+}
+
+.has-submenu.open .nav-link {
+  color: #ade5ff !important;
+}
+
+.activepage svg {
+  visibility: visible;
+}
+
+.activepage {
+  padding-top: 3px;
+}
+
+nav ul li svg {
+  visibility: hidden;
+  margin: 0 auto;
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.has-submenu {
+  /* position: relative; */
+  white-space: nowrap;
+}
+
+.sub-menu {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  /* transform: translateX(-50%); */
+  width: 100vw;
+  background: rgba(24, 32, 44, 0.92);
+  padding: 20px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  transition: opacity 0.2s;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+  justify-content: center;
+}
+.has-submenu.open .sub-menu {
+  display: flex !important;
+}
+
+.sub-menu .sub-columns-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.sectorSubItemsHome {
+  margin-left: -16%;
+}
+.sectorSubItemsOther {
+  margin-left: -1.5%;
+}
+
+.productSubItemsHome {
+  margin-left: 16.5%;
+}
+.productSubItemsOther {
+  margin-left: 30.5%;
+}
+.sub-menu ul {
+  /* gap: 10px; */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.sub-menu .submenu-link,
+.sub-menu .submenu-link:link,
+.sub-menu .submenu-link:visited {
+  color: #ade5ff !important;
+  font-size: 1.08rem;
+  font-weight: 400;
+  text-decoration: none !important;
+  background: none;
+  border: none;
+  padding: 0;
+  transition: color 0.2s;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sub-menu .submenu-link:hover,
+.sub-menu .submenu-link:active {
+  color: #fff !important;
+  text-decoration: underline !important;
+}
+
+.has-submenu .submenu-icon {
+  color: white !important;
+  transition: transform 0.3s ease;
+  -webkit-transition: transform 0.3s ease;
+  -moz-transition: transform 0.3s ease;
+  -ms-transition: transform 0.3s ease;
+  -o-transition: transform 0.3s ease;
+  white-space: nowrap;
+}
+
+.has-submenu.open .submenu-icon {
+  color: #ade5ff !important;
+  transform: rotate(180deg);
+}
+
+.dropdown-item {
+  display: block;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.burger-menu {
+  width: 30px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1001;
+  white-space: nowrap;
+}
+
+.burger-line {
+  width: 100%;
+  height: 3px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.burger-menu.active .burger-line:nth-child(1) {
+  transform: rotate(405deg) translate(5px, 5px);
+}
+
+.burger-menu.active .burger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-menu.active .burger-line:nth-child(3) {
+  transform: rotate(-405deg) translate(10px, -10px);
+}
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  overflow: auto;
+  left: -110%;
+  width: 100%;
+  height: 100vh;
+  background-color: #1c212b;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  padding: 60px 20px;
+  white-space: nowrap;
+}
+
+.side-menu.active {
+  left: 0;
+}
+
+.side-menu nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-left: 0;
+  white-space: nowrap;
+}
+
+.side-menu nav ul li {
+  line-height: normal;
+  font-size: 22px;
+  white-space: nowrap;
+}
+
+.side-menu nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.2s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  display: block;
+  padding: 10px 0;
+  white-space: nowrap;
+}
+
+.side-menu nav ul li a:hover {
+  color: #007bff;
+}
+
+#sectorsburgerSubMenu a,
+#productburgerSubMenu a {
+  font-size: 15px;
+  color: #ade5ff;
+  white-space: nowrap;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+@media (max-width: 988px) {
+  /* 600px */
+  .navbar {
+    backdrop-filter: blur(0px);
+  }
+}
+
+@media (max-width: 991px) {
+  .has-submenu .sub-menu {
+    display: none !important;
+    position: static;
+    width: 100%;
+    min-width: 0;
+    box-shadow: none;
+    padding: 0;
+    gap: 0;
+    height: auto;
+    left: auto;
+    transform: none;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    white-space: nowrap;
+  }
+
+  .sub-menu .sub-columns-container {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 20px;
+    padding-left: 20px;
+    white-space: nowrap;
+  }
+
+  .sub-menu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 1300px) {
+  .sectorSubItemsHome {
+    margin-left: -17%;
+  }
+  .sectorSubItemsOther {
+    margin-left: -1.5%;
+  }
+
+  .productSubItemsHome {
+    margin-left: 21%;
+  }
+  .productSubItemsOther {
+    margin-left: 35%;
+  }
+}
+@media (max-width: 1175px) {
+  .sectorSubItemsHome {
+    margin-left: -21%;
+  }
+  .sectorSubItemsOther {
+    margin-left: -1.5%;
+  }
+
+  .productSubItemsHome {
+    margin-left: 21%;
+  }
+  .productSubItemsOther {
+    margin-left: 42%;
+  }
+}
+@media (min-width: 2500px) {
+  .sectorSubItemsHome {
+    margin-left: -8%;
+  }
+  .productSubItemsHome {
+    margin-left: 10%;
+  }
+
+  .sectorSubItemsOther {
+    margin-left: 0%;
+  }
+
+  .productSubItemsOther {
+    margin-left: 18%;
+  }
+}
+@media (max-width: 2200px) {
+  .sectorSubItemsHome {
+    margin-left: -10%;
+  }
+  .productSubItemsHome {
+    margin-left: 11%;
+  }
+
+  .sectorSubItemsOther {
+    margin-left: 0%;
+  }
+
+  .productSubItemsOther {
+    margin-left: 21%;
+  }
+}
+
+@media (max-width: 2000px) {
+  .sectorSubItemsHome {
+    margin-left: -13%;
+  }
+  .productSubItemsHome {
+    margin-left: 11%;
+  }
+
+  .sectorSubItemsOther {
+    margin-left: 0%;
+  }
+
+  .productSubItemsOther {
+    margin-left: 21%;
+  }
+}
+
+@media (max-width: 1700px) {
+  .sectorSubItemsHome {
+    margin-left: -12%;
+  }
+  .productSubItemsHome {
+    margin-left: 13%;
+  }
+
+  .sectorSubItemsOther {
+    margin-left: 0%;
+  }
+
+  .productSubItemsOther {
+    margin-left: 27%;
+  }
+}
+
+@media (max-width: 1450px) {
+  .sectorSubItemsHome {
+    margin-left: -15%;
+  }
+  .productSubItemsHome {
+    margin-left: 15%;
+  }
+
+  .sectorSubItemsOther {
+    margin-left: -1.5%;
+  }
+
+  .productSubItemsOther {
+    margin-left: 30.5%;
+  }
+}
+@media (max-width: 991px) {
+  .navbar.home-page-navbar .logo-container {
+    display: none;
+  }
+  .axiom-logo {
+    margin-top: 10%;
+  }
+  /* أول ما يحصل scroll اللوجو يرجع */
+  .navbar.scrolled .logo-container {
+    display: flex !important;
+  }
+  .navbar.scrolled .axiom-logo {
+    margin-top: 20%;
+  }
+  .navbar.scrolled .burger-menu {
+    margin-top: 25%;
+  }
+}
